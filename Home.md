@@ -2,6 +2,7 @@ Welcome to the main.module wiki!
 
 Milestone #1:
 1. Start non-autonomous (1 week)
+   - function to start and stop autonomous mode.
    - give inputs (preprogrammed up down left sequence) 
    - log motor outputs
 

@@ -2,17 +2,23 @@ Welcome to the main.module wiki!
 
 Milestone #1:
 1. Start non-autonomous (1 day)
-   - function to start and stop autonomous mode.
-   - give inputs (preprogrammed up down left sequence) 
-   - log motor outputs
+* function to start and stop autonomous mode.
+* give inputs (preprogrammed up down left sequence) 
+* log motor outputs
 
-2. Autonomous (1 Month?)
-   - Relative location of the Observed Object, in the format of Angles, distance and probability (x,y,z), d,  p vs time.
-   - outputting motor commands.
+Autonomous:
+2. Calculate Vector
+* position (odometers ,gyro)
+* ideal paths ( curves, and splines)
+* propulsion(vector input)
+test:
+* Created Simulated data
+* Create ideal paths vs noisy paths, observe motor correction.
 
-3.  Create ideal paths vs noisy paths, observe motor correction. (1 Week)
+
+3. 
+
+
+4.  
     
 
-Milestone #2:
-
-TBD.

@@ -16,9 +16,4 @@ test:
 * Create ideal paths vs noisy paths, observe motor correction.
 
 
-3. 
-
-
-4.  
-    
 

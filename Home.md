@@ -8,7 +8,7 @@ Milestone #1:
 
 Autonomous:
 2. Calculate Vector
-* position (odometers ,gyro)
+* position (odometers ,gyro) pitch and roll = 0.
 * ideal paths ( curves, and splines)
 * propulsion(vector input)
 test:
@@ -16,4 +16,7 @@ test:
 * Create ideal paths vs noisy paths, observe motor correction.
 
 
+Hayden: Bazier, 
+Nishant: Gyro/Odometer ROS Class(create simulated data)
+Kevin: Calculate Vector
 

@@ -7,7 +7,7 @@ Milestone #1:
 * log motor outputs
 
 Autonomous:
-2. Calculate Vector
+2. Calculate Vector over time
 * position (odometers ,gyro) pitch and roll = 0.
 * create a predefined a path ( curves, and splines)
 * propulsion(vector input)

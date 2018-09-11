@@ -9,7 +9,7 @@ Milestone #1:
 Autonomous:
 2. Calculate Vector
 * position (odometers ,gyro) pitch and roll = 0.
-* ideal paths ( curves, and splines)
+* create a predefined a path ( curves, and splines)
 * propulsion(vector input)
 test:
 * Created Simulated data
